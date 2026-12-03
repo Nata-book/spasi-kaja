@@ -12,18 +12,18 @@
     background: linear-gradient(#0b1d3a, #16325c);
     color: #eaf2ff;
     margin: 0;
-    padding: 6px 10px;
+    padding: 10px 14px;
     position: relative;
     overflow-x: hidden;
   }
   header { text-align: center; margin: 4px 0; }
-  h1 { font-size: 17px; margin: 2px 0; }
-  #subtitle { font-size: 12px; font-style: italic; color: #bfe3ff; margin: 0; }
-  #msg { min-height: 20px; font-style: italic; color: #bfe3ff; font-size: 13px; text-align: center; max-width: 480px; }
+  h1 { font-size: 28px; margin: 2px 0; }
+  #subtitle { font-size: 16px; font-style: italic; color: #bfe3ff; margin: 0; }
+  #msg { min-height: 28px; font-style: italic; color: #bfe3ff; font-size: 17px; text-align: center; max-width: 640px; }
   #puzzle {
     display: grid;
-    grid-template-columns: repeat(3, 92px);
-    grid-template-rows: repeat(3, 92px);
+    grid-template-columns: repeat(3, 170px);
+    grid-template-rows: repeat(3, 170px);
     gap: 4px;
     margin: 6px 0;
     position: relative;
@@ -49,7 +49,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 22px;
+    font-size: 36px;
   }
   .piece .ice::after { content: '\2744'; }
   .piece.open .ice {
@@ -63,12 +63,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 3px;
+    gap: 5px;
     pointer-events: none;
     z-index: 5;
   }
   #word span {
-    font-size: 30px;
+    font-size: 56px;
     font-weight: bold;
     color: #fff;
     text-shadow: 0 0 10px #7ec8ff, 0 2px 3px #0b1d3a;
@@ -118,13 +118,13 @@
   }
   #dawn.show { opacity: 1; }
 
-  #question { font-size: 15px; min-height: 40px; text-align: center; margin: 4px 0; max-width: 460px; }
-  #answers { max-width: 480px; text-align: center; }
+  #question { font-size: 24px; min-height: 64px; text-align: center; margin: 6px 0; max-width: 640px; }
+  #answers { max-width: 700px; text-align: center; }
   #answers button {
-    margin: 3px; padding: 6px 12px;
+    margin: 5px; padding: 12px 22px;
     border: 2px solid #7db8e8; border-radius: 10px;
     background: rgba(255,255,255,0.9); color: #16325c;
-    cursor: pointer; font-size: 14px; font-family: inherit;
+    cursor: pointer; font-size: 20px; font-family: inherit;
   }
   #answers button:hover:not(:disabled) { background: #e8f4ff; }
   #answers button.right { border-color: #4caf50; background: #e2f5e4; }
@@ -138,13 +138,13 @@
     100% { transform: translateX(0); }
   }
   #restart {
-    margin: 6px 0; padding: 8px 22px;
+    margin: 8px 0; padding: 12px 30px;
     border: 2px solid #ffd97d; border-radius: 12px;
     background: rgba(255,255,255,0.9); color: #16325c;
-    cursor: pointer; font-size: 15px; font-family: inherit; font-weight: bold;
+    cursor: pointer; font-size: 22px; font-family: inherit; font-weight: bold;
   }
   #restart:hover { background: #fff8e0; }
-  #win { color: #ffd97d; font-size: 18px; font-weight: bold; min-height: 24px; }
+  #win { color: #ffd97d; font-size: 27px; font-weight: bold; min-height: 30px; }
 </style>
 </head>
 <body>
